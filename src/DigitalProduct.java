@@ -9,18 +9,18 @@ public class DigitalProduct extends Product {
 		this.size = weight;
 	}
 
-	public double getWeight() {
+	public double getSize() {
 		return size;
 	}
 
-	public void setWeight(double weight) {
-		this.size = weight;
+	public void setSize(double size) {
+		this.size = size;
 	}
 	@Override
 	public String toString() {
 		return "ID: "+ this.getId()+ "| Name: "
 				       + this.getName()+ "| Price: "
 				       + this.getPrice() +"| Type: DigitalProduct | Size: "
-				       + this.getWeight() + " MB";
+				       + this.getSize() + " MB";
 	}
 }
